@@ -10,6 +10,9 @@ Hosted privacy policies for [KawaNova](https://github.com/KawaNova) Android apps
 - TabMarkList (Chrome): https://kawanova.github.io/privacy-policy/tabmarklist.html
 - 書き置き / Sidejot (Chrome): https://kawanova.github.io/privacy-policy/sidejot.html
 - SnapRedact (Chrome): https://kawanova.github.io/privacy-policy/snapredact.html
+- Table2Sheet (Microsoft Edge): https://kawanova.github.io/privacy-policy/table2sheet-edge.html
+- QuickImage Saver (Microsoft Edge): https://kawanova.github.io/privacy-policy/quickimage-edge.html
+- SnapRedact (Microsoft Edge): https://kawanova.github.io/privacy-policy/snapredact-edge.html
 
 ## GitHub Pages setup
 

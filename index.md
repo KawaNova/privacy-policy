@@ -69,6 +69,12 @@ Google Play Console に共通ポリシーとして登録可能な全アプリ対
 * [書き置き (Sidejot)](./sidejot.html)
 * [SnapRedact](./snapredact.html)
 
+## Microsoft Edge 拡張機能
+
+* [Table2Sheet](./table2sheet-edge.html)
+* [QuickImage Saver](./quickimage-edge.html)
+* [SnapRedact](./snapredact-edge.html)
+
 ---
 
 ## 🌐 GitHub Pages 運用情報
