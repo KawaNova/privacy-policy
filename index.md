@@ -67,6 +67,7 @@ Google Play Console に共通ポリシーとして登録可能な全アプリ対
 * [TabMarkList](./tabmarklist.html)
 * [DeepWork Vault](./deepwork-vault.html)
 * [書き置き (Sidejot)](./sidejot.html)
+* [SnapRedact](./snapredact.html)
 
 ---
 
